@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오시는 길 | 남구사랑채주간보호센터</title>
+<meta name="description" content="전남광주통합특별시 남구 행암길 8, 에코빌딩 1층. 지도와 길찾기를 안내합니다.">
+<link rel="canonical" href="https://namgu-sarangchae.github.io/map.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="남구사랑채주간보호센터">
+<meta property="og:title" content="오시는 길 | 남구사랑채주간보호센터">
+<meta property="og:description" content="전남광주통합특별시 남구 행암길 8, 에코빌딩 1층. 지도와 길찾기를 안내합니다.">
+<meta property="og:url" content="https://namgu-sarangchae.github.io/map.html">
+<meta property="og:image" content="https://namgu-sarangchae.github.io/images/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23ffc72c'/><path d='M8 17l8-8 8 8v7H8z' fill='%231d2b4a'/></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/innks/NanumSquareRound@master/nanumsquareround.min.css">
+<link rel="stylesheet" href="style.css?v=2">
+<script>try{if(localStorage.getItem('big'))document.documentElement.className='bigger'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="./" aria-label="남구사랑채주간보호센터 첫 화면"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#ffc72c"/><path d="M8 17l8-8 8 8v7H8z" fill="#1d2b4a"/></svg><span>남구사랑채<wbr>주간보호센터</span></a>
+  <button class="big" type="button" aria-pressed="false">글자 크게</button>
+  <nav aria-label="주 메뉴"><a href="day.html">하루 일과</a><a href="cost.html">비용</a><a href="guide.html">이용 방법</a><a href="map.html" aria-current="page">오시는 길</a></nav>
+</div></header>
+<main id="main">
+<section class="phead"><div class="wrap"><h1>오시는 길</h1><p><span data-f="주소"></span></p></div></section>
+<section class="sec tight"><div class="wrap">
+  <iframe id="gmap" title="센터 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  <div class="acts maps"><a class="btn" id="kway" target="_blank" rel="noopener">카카오맵 길찾기</a><a class="btn line" id="nmap" target="_blank" rel="noopener">네이버 지도로 보기</a><button class="btn line" id="copy" type="button">주소 복사</button></div>
+  <dl class="info">
+    <div><dt>주소</dt><dd data-f="주소"></dd></div>
+    <div data-need="찾아오는설명" hidden><dt>찾아오기</dt><dd data-f="찾아오는설명"></dd></div>
+    <div data-need="운영시간" hidden><dt>운영시간</dt><dd data-f="운영시간"></dd></div>
+    <div data-need="전화" hidden><dt>전화</dt><dd><a data-tel><span data-f="전화"></span></a></dd></div>
+  </dl>
+</div></section>
+<section class="sec navy" data-need="문자받을휴대폰" hidden><div class="wrap narrow"><form id="ask">
+  <h2>문자로 물어보기</h2>
+  <label for="a-name">성함</label><input id="a-name" autocomplete="name" required>
+  <label for="a-tel">연락받으실 전화번호</label><input id="a-tel" type="tel" inputmode="tel" autocomplete="tel" required>
+  <label for="a-msg">궁금하신 점</label><textarea id="a-msg" rows="3" required></textarea>
+  <button class="btn" type="submit">문자 보내기</button>
+  <p class="say" id="say" role="status">누르시면 휴대폰 문자 화면이 열립니다. 적으신 내용은 홈페이지에 저장되지 않습니다.</p>
+</form></div></section>
+</main>
+<footer><div class="wrap">
+  <b>남구사랑채주간보호센터</b>
+  <p><span data-f="주소"></span> <span data-need="전화" hidden>전화 <a data-tel><span data-f="전화"></span></a></span></p>
+  <p data-need="대표자" hidden>대표 <span data-f="대표자"></span> <span data-need="장기요양기관번호" hidden>장기요양기관번호 <span data-f="장기요양기관번호"></span></span></p>
+  <p class="ai">사진은 이해를 돕기 위해 AI로 만든 것으로, 실제 센터와 어르신의 모습이 아닙니다.</p>
+</div></footer>
+<div class="bar" data-need="전화" hidden><a class="b1" data-tel>전화하기</a><a href="map.html">오시는 길</a></div>
+<script src="center-info.js?v=2"></script><script src="app.js?v=2"></script>
+</body></html>
